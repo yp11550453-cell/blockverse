@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BLOCKVERSE — Multiplayer World</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Noto+Sans+TC:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game"></div>
+<div class="brand"><span class="cube">◆</span><div><b>BLOCKVERSE</b><small>YOUR WORLD. YOUR RULES.</small></div></div>
+<div class="topright"><span class="live"><i></i> LIVE WORLD</span><span id="roomLabel">ROOM: CLASSROOM</span></div>
+<div id="joinScreen" class="overlay"><div class="panel joinpanel"><div class="eyebrow">MULTIPLAYER VOXEL UNIVERSE</div><h1>ENTER THE<br><em>BLOCKVERSE.</em></h1><p>和朋友一起探索、建造，創造屬於你們的世界。</p><label>你的玩家名稱</label><input id="nameInput" maxlength="18" placeholder="例如：BlockMaster" value="Player">
+<label>房間代碼</label><input id="roomInput" maxlength="24" value="classroom" placeholder="輸入房間代碼"><button id="joinBtn">進入世界 <span>↗</span></button><small class="hint">分享相同房間代碼，就能和同學一起玩。</small></div></div>
+<div id="hud" class="hidden"><div class="stats"><div class="stat"><small>ONLINE PLAYERS</small><b id="playerCount">1</b></div><div class="stat"><small>WORLD STATUS</small><b class="green">CONNECTED</b></div></div><div class="help"><b>操作指南</b><span><kbd>W A S D</kbd> 移動　<kbd>SPACE</kbd> 跳躍</span><span><kbd>左鍵</kbd> 破壞方塊　<kbd>右鍵</kbd> 放置方塊</span><span><kbd>1–5</kbd> 切換方塊　<kbd>ESC</kbd> 釋放滑鼠</span></div><div class="hotbar" id="hotbar"></div><div class="crosshair">+</div><div class="chatbox"><div id="messages"><div class="sysmsg">✦ 歡迎來到 BlockVerse！</div></div><form id="chatForm"><input id="chatInput" maxlength="180" placeholder="傳送訊息… 按 Enter" autocomplete="off"></form></div><div class="roster"><b>玩家 <span id="rosterCount">1</span></b><div id="rosterList"></div></div></div>
+<div id="toast"></div>
+<script src="/socket.io/socket.io.js"></script><script type="module" src="game.js"></script>
+</body></html>
